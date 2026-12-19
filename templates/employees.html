@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Employees</title>
+</head>
+
+<body>
+    {%for i in employee_list%}
+    <ol>
+
+        <li>Name : {{i["name"] | upper}}</li>
+        <li>Age : {{i["age"]}}</li>
+        <li>Department : {{i["dept"]}}</li>
+        <li>Salary : {{i["salary"]}}</li>
+        <li>Email : {{i["email"]}}</li>
+
+    </ol>
+    {%endfor%}
+</body>
+</html`
